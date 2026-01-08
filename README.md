@@ -1,5 +1,7 @@
 # Icon Matching Game
 
+![Game Banner](banner.png)
+
 A fun and interactive memory card matching game built with HTML, CSS, and JavaScript, integrated with Firebase for global leaderboard functionality.
 
 ## 🎮 Features
@@ -18,6 +20,18 @@ A fun and interactive memory card matching game built with HTML, CSS, and JavaSc
 - **Backend:** Firebase v10
   - **Authentication:** Anonymous Sign-in
   - **Firestore:** Database for storing leaderboard stats
+
+## 💻 Simple Code Section
+
+Here is a snippet showing how the card flip event is attached:
+
+```javascript
+cards.forEach(card => card.addEventListener('click', flipCard));
+
+function flipCard() {
+  this.classList.toggle('flip');
+}
+```
 
 ## 🚀 Getting Started
 
